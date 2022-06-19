@@ -1,0 +1,2 @@
+Originally I made a working function that sorted the numbers into a new array but I realized I would need to use a jagged array to make the conversion work properly.  I had to research how to use jagged arrays but it was not a complicated change to make.
+I stumbled into some problems with out of bounds errors, I figured out that array.Length would not work for a 2D array so I instead had to use array.GetLength(0) and this fixed the issue.
